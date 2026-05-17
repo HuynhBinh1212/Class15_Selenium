@@ -4,7 +4,7 @@ public class airbnbHomePage {
     //Locator 1
     By byLnkHome = By.xpath("//a[@aria-label='Airbnb homepage']");
 
-    //
+    //Locator 2
     By byLnkHomes = By.linkText("Homes");
 
     //Locator 3
